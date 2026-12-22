@@ -43,3 +43,27 @@ button {
 button:hover {
     background-color: #0056b3;
 }
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+#list {
+    list-style: none;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 0;
+    text-align: left;
+}
+
+#list li {
+    background: white;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 3px;
+    overflow-wrap: anywhere;
+}
+
+#list button {
+    margin-top: 8px;
+}

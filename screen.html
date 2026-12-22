@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>New Reminder</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="screen.css">
 </head>
 
 <body>
@@ -17,14 +17,13 @@
             <div class="form-group">
                 <label for="date">Select a Date:</label>
                 <input type="date" id="date" name="date" required>
-                <span class="calendar-icon">📅</span>
             </div>
             <div class="form-group">
                 <label for="subject">Subject:</label>
                 <select id="subject" name="subject" required>
-                    <option value="subject1">Subject 1</option>
-                    <option value="subject2">Subject 2</option>
-                    <option value="subject3">Subject 3</option>
+                    <option value="Meeting">Meeting</option>
+                    <option value="Birthday">Birthday</option>
+                    <option value="Bill payment">Bill payment</option>
                 </select>
             </div>
             <div class="form-group">
@@ -44,7 +43,7 @@
                 <input type="tel" id="sms-no" name="sms-no">
             </div>
             <div class="form-group">
-                <label for="recur">Recur for next:</label>
+                <span>Recur for next:</span><br>
                 <input type="checkbox" id="7-days" name="recur" value="7-days">
                 <label for="7-days">7 Days</label>
                 <input type="checkbox" id="5-days" name="recur" value="5-days">
@@ -55,9 +54,10 @@
                 <label for="2-days">2 Days</label>
             </div>
             <button type="submit">Set Reminder</button>
+            <p><a href="home.html">Back to home</a></p>
         </form>
     </main>
-    <script src="script.js"></script>
+    <script src="screen.js"></script>
 </body>
 
 </html>

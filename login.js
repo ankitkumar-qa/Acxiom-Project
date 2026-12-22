@@ -1,18 +1,11 @@
-// script.js
-document.addEventListener("DOMContentLoaded", function() {
-    const loginForm = document.getElementById("login-form");
-
-    loginForm.addEventListener("submit", function(e) {
-        e.preventDefault();
-
-        const username = document.getElementById("username").value;
-        const password = document.getElementById("password").value;
-
-        // Here, you can add your validation logic.
-        // For example, you can check if the username and password are correct,
-        // and then redirect the user to the main page if they are.
-
-        // For this example, we'll simply display an alert.
-        alert(`Username: ${username}\nPassword: ${password}`);
-    });
+// Demo login only: there is no server, so the password is never checked or saved.
+document.getElementById("login-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    const username = document.getElementById("username").value.trim();
+    if (!username) {
+        alert("Please enter a username.");
+        return;
+    }
+    sessionStorage.setItem("username", username);
+    location.href = "home.html";
 });

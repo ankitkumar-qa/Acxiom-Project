@@ -5,13 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reminder Application</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
 </head>
 
 <body>
     <header>
-        <h1>Welcome to the Reminder Application</h1>
-        <p>Today is <span id="current-date">Tuesday, 14th Of February</span>.</p>
+        <h1>Welcome, <span id="username"></span></h1>
+        <p>Today is <span id="current-date"></span>.</p>
     </header>
     <main>
         <section class="actions">
@@ -23,8 +23,10 @@
             <button id="view-reminders">View your Reminders</button>
             <button id="logout">Log out</button>
         </section>
+        <p id="message" role="status"></p>
+        <ul id="list"></ul>
     </main>
-    <script src="scripts.js"></script>
+    <script src="home.js"></script>
 </body>
 
 </html>
